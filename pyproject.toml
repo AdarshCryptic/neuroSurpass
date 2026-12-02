@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neurosurpass"
+version = "0.2.0"
+description = "neuroSurpass — AI agent security lab. Tests prompt-injection resilience of lab agents you own, with harmless canaries and a deep-thinking analyser."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+neurosurpass = "neurosurpass.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["neurosurpass*"]
